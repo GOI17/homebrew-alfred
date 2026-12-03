@@ -4,8 +4,8 @@
 class Alfred < Formula
   desc "Workspace, memory and agent harness runtime"
   homepage "https://alfred.alfredlabs.org"
-  url "https://github.com/GOI17/alfred/releases/download/v1.9.1/alfred-1.9.1-runtime.tar.gz"
-  sha256 "70c53d56c32eefd065cf5378f6381fc53b4e805c12c218517dc01626f272a14e"
+  url "https://github.com/GOI17/alfred/releases/download/v1.10.0/alfred-1.10.0-runtime.tar.gz"
+  sha256 "def1078eb6eff7d67bb3f508bb9455d812b2ddcad98fbc84e07734cc6ae460ee"
 
   depends_on "node"
 
